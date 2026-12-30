@@ -1,0 +1,5 @@
+*.exe
+*.o
+/huffman_V2
+*_codes.txt
+*_compresse.txt

@@ -1,0 +1,10 @@
+<projet>
+    <nom>Huffman</nom>
+    <langage>C</langage>
+    <auteur>Etudiant</auteur>
+    <code_source>
+        <fonction>main</fonction>
+        <return>0</return>
+    </code_source>
+    <status>Valide</status>
+</projet>

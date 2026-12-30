@@ -1,0 +1,4 @@
+La compression de donnees est un domaine fondamental de l'informatique moderne.
+Elle permet de reduire la taille des fichiers pour optimiser le stockage et la transmission.
+L'algorithme de Huffman utilise la frequence d'apparition des caracteres.
+C'est un algorithme glouton qui construit un arbre binaire optimal.
