@@ -36,3 +36,7 @@ The French-language menu offers built-in tests, compression, decompression and e
 | `Makefile` | GCC build |
 
 Generated files and executables are intentionally excluded. This is an educational implementation, not a production archive format.
+
+## License
+
+The original project code is licensed under the [MIT License](LICENSE). Third-party materials retain their respective licenses and rights.
